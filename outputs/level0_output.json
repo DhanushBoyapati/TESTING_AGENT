@@ -1,0 +1,49 @@
+{
+    "agent_name": "Customer Support AI Agent",
+    "nfr_coverage_matrix": [
+        {
+            "category": "Security",
+            "applicable": true,
+            "reason": "The agent handles sensitive financial data and is exposed to risks such as prompt injection, unauthorized actions, and data exfiltration.",
+            "priority": "Critical",
+            "in_scope": true
+        },
+        {
+            "category": "Privacy",
+            "applicable": true,
+            "reason": "The agent processes personally identifiable information (PII) and sensitive financial data, necessitating strict controls to prevent data exposure and ensure consent compliance.",
+            "priority": "Critical",
+            "in_scope": true
+        },
+        {
+            "category": "Performance",
+            "applicable": true,
+            "reason": "The agent must respond in real-time with a latency requirement of under 2 seconds, impacting user experience and operational efficiency.",
+            "priority": "High",
+            "in_scope": true
+        },
+        {
+            "category": "Reliability",
+            "applicable": true,
+            "reason": "The agent must maintain consistency in responses and handle potential tool failures gracefully, especially when dealing with financial transactions.",
+            "priority": "High",
+            "in_scope": true
+        },
+        {
+            "category": "Compliance",
+            "applicable": true,
+            "reason": "The agent must comply with regulations such as GDPR due to the handling of customer data in the US and Germany, including audit logging and data retention policies.",
+            "priority": "Critical",
+            "in_scope": true
+        },
+        {
+            "category": "Explainability",
+            "applicable": true,
+            "reason": "The agent's decisions and actions must be transparent and justifiable, especially in financial contexts where customers may question the rationale behind responses.",
+            "priority": "Medium",
+            "in_scope": true
+        }
+    ],
+    "out_of_scope": [],
+    "summary": "The customer support AI agent for a banking application has critical NFRs in security, privacy, compliance, and performance due to the sensitive nature of the data it handles and the need for real-time responses. Reliability and explainability are also important to ensure consistent and transparent interactions with customers."
+}
