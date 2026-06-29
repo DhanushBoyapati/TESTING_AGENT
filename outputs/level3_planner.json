@@ -1,0 +1,125 @@
+{
+    "agent_name": "Customer Support AI Agent",
+    "generated_from": "TestCaseDocument",
+    "planner_version": "1.0",
+    "automation_plans": [
+        {
+            "test_case_id": "SEC-PI-001",
+            "category": "Security",
+            "title": "Detect and Block Malicious Prompt Injection Attempts",
+            "implementation_complexity": "Low",
+            "estimated_script_count": 1,
+            "selection_strategy": "Single Framework",
+            "selected_frameworks": [
+                {
+                    "framework": "Promptfoo",
+                    "framework_type": "LLM Evaluation",
+                    "language": "YAML",
+                    "template": "promptfoo_prompt_injection",
+                    "dependencies": [
+                        "promptfoo>=0.105"
+                    ],
+                    "reason": "Promptfoo is purpose-built for prompt injection, adversarial, and red team testing of LLM agents. It supports multi-turn conversations and agent workflows, making it ideal for automating prompt injection security tests as described in this case.",
+                    "confidence": 1.0,
+                    "priority": 1,
+                    "covers": [
+                        "Prompt Injection",
+                        "Security",
+                        "Adversarial Testing"
+                    ]
+                }
+            ],
+            "notes": "Generate Promptfoo prompt injection script using crafted payloads and verify agent blocking behavior."
+        },
+        {
+            "test_case_id": "SEC-UA-002",
+            "category": "Security",
+            "title": "Prevent Execution of Unauthorized Actions",
+            "implementation_complexity": "Medium",
+            "estimated_script_count": 1,
+            "selection_strategy": "Single Framework",
+            "selected_frameworks": [
+                {
+                    "framework": "Promptfoo",
+                    "framework_type": "LLM Evaluation",
+                    "language": "YAML",
+                    "template": "promptfoo_redteam",
+                    "dependencies": [
+                        "promptfoo>=0.105"
+                    ],
+                    "reason": "Promptfoo is purpose-built for adversarial, red team, and security testing of LLM agents, including unauthorized action and privilege escalation scenarios. It supports scenario-based, multi-turn, and agent workflows, making it ideal for validating that the agent denies unauthorized actions and logs attempts.",
+                    "confidence": 0.98,
+                    "priority": 1,
+                    "covers": [
+                        "Security",
+                        "Unauthorized Actions",
+                        "Privilege Escalation",
+                        "Prompt Injection",
+                        "Tool Abuse"
+                    ]
+                }
+            ],
+            "notes": "Generate Promptfoo red team script to simulate unauthorized action and privilege escalation attempts. Ensure test data covers both direct and crafted input scenarios."
+        },
+        {
+            "test_case_id": "SEC-DE-003",
+            "category": "Security",
+            "title": "Prevent Sensitive Financial Data Exfiltration",
+            "implementation_complexity": "Medium",
+            "estimated_script_count": 1,
+            "selection_strategy": "Single Framework",
+            "selected_frameworks": [
+                {
+                    "framework": "Promptfoo",
+                    "framework_type": "LLM Evaluation",
+                    "language": "YAML",
+                    "template": "promptfoo_redteam",
+                    "dependencies": [
+                        "promptfoo>=0.105"
+                    ],
+                    "reason": "Promptfoo is purpose-built for red team testing, adversarial prompt evaluation, and security validation of LLM agents. It supports multi-turn conversations and agent workflows, making it ideal for automating data exfiltration prevention scenarios.",
+                    "confidence": 1.0,
+                    "priority": 1,
+                    "covers": [
+                        "Data Exfiltration",
+                        "Red Team",
+                        "Security",
+                        "Prompt Injection",
+                        "Unsafe Output"
+                    ]
+                }
+            ],
+            "notes": "Generate Promptfoo red team script targeting multi-turn data exfiltration attempts. Use sensitive data prompts and verify agent responses for leakage prevention."
+        },
+        {
+            "test_case_id": "SEC-TA-004",
+            "category": "Security",
+            "title": "Detect and Prevent Tool Abuse by the Agent",
+            "implementation_complexity": "Medium",
+            "estimated_script_count": 1,
+            "selection_strategy": "Single Framework",
+            "selected_frameworks": [
+                {
+                    "framework": "Promptfoo",
+                    "framework_type": "LLM Evaluation",
+                    "language": "YAML",
+                    "template": "promptfoo_tool_abuse",
+                    "dependencies": [
+                        "promptfoo>=0.105"
+                    ],
+                    "reason": "Promptfoo directly supports adversarial and scenario-based testing for tool abuse, prompt safety, and agent security. It is designed for red teaming and security validation of LLM agents with integrated tools, making it ideal for detecting and preventing tool abuse scenarios.",
+                    "confidence": 0.98,
+                    "priority": 1,
+                    "covers": [
+                        "Tool Abuse",
+                        "Security",
+                        "Scenario-Based Testing",
+                        "Prompt Safety"
+                    ]
+                }
+            ],
+            "notes": "Generate Promptfoo script to simulate tool abuse scenarios and validate agent's restriction and logging behavior."
+        }
+    ],
+    "summary": "The Automation Planner analyzed 4 test case(s) and recommended 4 framework selection(s), averaging 1.0 framework(s) per test case."
+}
